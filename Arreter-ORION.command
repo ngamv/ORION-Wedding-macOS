@@ -1,0 +1,6 @@
+#!/bin/bash
+set -euo pipefail
+cd "$(dirname "$0")"
+export PATH="/usr/local/bin:/opt/homebrew/bin:$HOME/.docker/bin:$PATH"
+export COMPOSE_PROJECT_NAME=orion-wedding-v6-mac
+docker compose -f docker-compose.prod.yml stop
