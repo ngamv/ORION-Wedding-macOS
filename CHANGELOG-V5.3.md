@@ -1,0 +1,2 @@
+# V5.3 — Contexte métier consultatif
+Sélection lexicale déterministe par agent, maximum trois brouillons de 1000 caractères chacun. Provenance et version renvoyées dans le livrable. Les fiches restent non vérifiées; aucune action externe ni validation automatique. Les skills existants sont conservés. Les tests utilisent des agents factices; pas de validation HTTP/Ollama ni de contrôle factuel. La sélection lexicale ne garantit pas la pertinence. Les anciennes identités de mission sont conservées pour éviter le rejeu.

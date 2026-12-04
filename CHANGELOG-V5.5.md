@@ -1,0 +1,2 @@
+# V5.5 — Apprentissage supervisé
+GET /wedding/dossiers/{dossier_id}/learning-summary (préfixe selon montage API) : agrégation des évaluations par tâche, propriétaire et dossier, sur tout l'historique. Notes absentes exclues de la moyenne. Signal indicatif : deux rejets ou au moins deux notes de moyenne <= 2,5. Pas de modification de prompt ni de transfert entre dossiers. Pas de diagnostic causal ou d'attribution à un agent individuel. Deux tests supplémentaires, 155 réussis sous Linux Python 3.13.5. HTTP, Ollama et intégration CEO/CIO non testés/non intégrés à ce module.

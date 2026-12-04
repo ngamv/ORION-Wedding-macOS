@@ -1,0 +1,162 @@
+[
+  {
+    "id": "skill_wedding_prospection",
+    "name": "Prospection mariage",
+    "procedure": "Qualifier les prospects, consentement et prochaine action",
+    "deliverable": "fiche de qualification et questions",
+    "status": "draft",
+    "human_validation_required": true
+  },
+  {
+    "id": "skill_wedding_brief",
+    "name": "Brief des mariés",
+    "procedure": "Recueillir attentes, contraintes, date et invités",
+    "deliverable": "cahier des charges et inconnues",
+    "status": "draft",
+    "human_validation_required": true
+  },
+  {
+    "id": "skill_wedding_client",
+    "name": "Relation mariés",
+    "procedure": "Suivre décisions, demandes et désaccords",
+    "deliverable": "compte rendu et actions à valider",
+    "status": "draft",
+    "human_validation_required": true
+  },
+  {
+    "id": "skill_wedding_budget",
+    "name": "Budget mariage",
+    "procedure": "Ventiler engagé, payé, restant et réserve sans double comptage",
+    "deliverable": "tableau chiffré et total contrôlé",
+    "status": "draft",
+    "human_validation_required": true
+  },
+  {
+    "id": "skill_wedding_concept",
+    "name": "Direction créative",
+    "procedure": "Définir ambiance, palette et cohérence avec le budget",
+    "deliverable": "concept et alternatives",
+    "status": "draft",
+    "human_validation_required": true
+  },
+  {
+    "id": "skill_wedding_lieu",
+    "name": "Sélection du lieu",
+    "procedure": "Comparer capacité, accessibilité, restrictions et coût",
+    "deliverable": "grille comparative et vérifications",
+    "status": "draft",
+    "human_validation_required": true
+  },
+  {
+    "id": "skill_wedding_devis",
+    "name": "Comparaison de devis",
+    "procedure": "Comparer périmètre, taxes, exclusions et conditions",
+    "deliverable": "comparatif à périmètre égal",
+    "status": "draft",
+    "human_validation_required": true
+  },
+  {
+    "id": "skill_wedding_traiteur",
+    "name": "Traiteur",
+    "procedure": "Prévoir menus, allergies déclarées et contraintes de service",
+    "deliverable": "questions au traiteur et plan de service",
+    "status": "draft",
+    "human_validation_required": true
+  },
+  {
+    "id": "skill_wedding_photo",
+    "name": "Photo et vidéo",
+    "procedure": "Définir couverture, droits et livrables",
+    "deliverable": "brief et critères de réception",
+    "status": "draft",
+    "human_validation_required": true
+  },
+  {
+    "id": "skill_wedding_ambiance",
+    "name": "Musique et animation",
+    "procedure": "Planifier ambiance, horaires et contraintes sonores",
+    "deliverable": "conducteur et besoins techniques",
+    "status": "draft",
+    "human_validation_required": true
+  },
+  {
+    "id": "skill_wedding_scenographie",
+    "name": "Scénographie",
+    "procedure": "Planifier décoration, montage et démontage",
+    "deliverable": "inventaire et plan de montage",
+    "status": "draft",
+    "human_validation_required": true
+  },
+  {
+    "id": "skill_wedding_invitations",
+    "name": "Invitations",
+    "procedure": "Préparer textes, calendrier et informations pratiques",
+    "deliverable": "brouillon et liste de vérification",
+    "status": "draft",
+    "human_validation_required": true
+  },
+  {
+    "id": "skill_wedding_rsvp",
+    "name": "Suivi RSVP",
+    "procedure": "Distinguer confirmé, refusé et sans réponse",
+    "deliverable": "décompte et relances proposées",
+    "status": "draft",
+    "human_validation_required": true
+  },
+  {
+    "id": "skill_wedding_tables",
+    "name": "Plan de table",
+    "procedure": "Respecter capacités, accessibilité et préférences",
+    "deliverable": "affectations et conflits à résoudre",
+    "status": "draft",
+    "human_validation_required": true
+  },
+  {
+    "id": "skill_wedding_transport",
+    "name": "Transport et hébergement",
+    "procedure": "Comparer trajets, capacités et marges horaires",
+    "deliverable": "plan logistique et alternatives",
+    "status": "draft",
+    "human_validation_required": true
+  },
+  {
+    "id": "skill_wedding_planning",
+    "name": "Rétroplanning",
+    "procedure": "Identifier échéances, responsables et dépendances",
+    "deliverable": "planning daté et chemin critique",
+    "status": "draft",
+    "human_validation_required": true
+  },
+  {
+    "id": "skill_wedding_jourj",
+    "name": "Coordination Jour J",
+    "procedure": "Organiser séquences, responsables et contacts",
+    "deliverable": "conducteur opérationnel",
+    "status": "draft",
+    "human_validation_required": true
+  },
+  {
+    "id": "skill_wedding_imprevus",
+    "name": "Gestion des imprévus",
+    "procedure": "Identifier risques, déclencheurs et solutions de repli",
+    "deliverable": "registre des risques et escalades",
+    "status": "draft",
+    "human_validation_required": true
+  },
+  {
+    "id": "skill_wedding_cloture",
+    "name": "Clôture financière",
+    "procedure": "Rapprocher factures, acomptes et solde",
+    "deliverable": "rapprochement et écarts",
+    "status": "draft",
+    "human_validation_required": true
+  },
+  {
+    "id": "skill_wedding_bilan",
+    "name": "Bilan et fidélisation",
+    "procedure": "Recueillir retours et enseignements",
+    "deliverable": "bilan et actions proposées",
+    "status": "draft",
+    "human_validation_required": true
+  }
+]

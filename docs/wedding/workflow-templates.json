@@ -1,0 +1,357 @@
+[
+  {
+    "id": "wedding_prospection",
+    "name": "Prospection mariage",
+    "steps": [
+      {
+        "agent_id": "wedding_prospection",
+        "label": "prospection",
+        "pass_output": true
+      },
+      {
+        "agent_id": "wedding_brief",
+        "label": "brief",
+        "pass_output": true
+      }
+    ]
+  },
+  {
+    "id": "wedding_brief",
+    "name": "Brief des mariés",
+    "steps": [
+      {
+        "agent_id": "wedding_brief",
+        "label": "brief",
+        "pass_output": true
+      },
+      {
+        "agent_id": "wedding_budget",
+        "label": "budget",
+        "pass_output": true
+      }
+    ]
+  },
+  {
+    "id": "wedding_client",
+    "name": "Relation mariés",
+    "steps": [
+      {
+        "agent_id": "wedding_client",
+        "label": "client",
+        "pass_output": true
+      },
+      {
+        "agent_id": "wedding_planning",
+        "label": "planning",
+        "pass_output": true
+      }
+    ]
+  },
+  {
+    "id": "wedding_budget",
+    "name": "Budget mariage",
+    "steps": [
+      {
+        "agent_id": "wedding_brief",
+        "label": "brief",
+        "pass_output": true
+      },
+      {
+        "agent_id": "wedding_budget",
+        "label": "budget",
+        "pass_output": true
+      },
+      {
+        "agent_id": "wedding_cloture",
+        "label": "cloture",
+        "pass_output": true
+      }
+    ]
+  },
+  {
+    "id": "wedding_concept",
+    "name": "Direction créative",
+    "steps": [
+      {
+        "agent_id": "wedding_concept",
+        "label": "concept",
+        "pass_output": true
+      },
+      {
+        "agent_id": "wedding_scenographie",
+        "label": "scenographie",
+        "pass_output": true
+      },
+      {
+        "agent_id": "wedding_budget",
+        "label": "budget",
+        "pass_output": true
+      }
+    ]
+  },
+  {
+    "id": "wedding_lieu",
+    "name": "Sélection du lieu",
+    "steps": [
+      {
+        "agent_id": "wedding_lieu",
+        "label": "lieu",
+        "pass_output": true
+      },
+      {
+        "agent_id": "wedding_devis",
+        "label": "devis",
+        "pass_output": true
+      },
+      {
+        "agent_id": "wedding_budget",
+        "label": "budget",
+        "pass_output": true
+      }
+    ]
+  },
+  {
+    "id": "wedding_devis",
+    "name": "Comparaison de devis",
+    "steps": [
+      {
+        "agent_id": "wedding_devis",
+        "label": "devis",
+        "pass_output": true
+      },
+      {
+        "agent_id": "wedding_budget",
+        "label": "budget",
+        "pass_output": true
+      }
+    ]
+  },
+  {
+    "id": "wedding_traiteur",
+    "name": "Traiteur",
+    "steps": [
+      {
+        "agent_id": "wedding_traiteur",
+        "label": "traiteur",
+        "pass_output": true
+      },
+      {
+        "agent_id": "wedding_devis",
+        "label": "devis",
+        "pass_output": true
+      },
+      {
+        "agent_id": "wedding_budget",
+        "label": "budget",
+        "pass_output": true
+      }
+    ]
+  },
+  {
+    "id": "wedding_photo",
+    "name": "Photo et vidéo",
+    "steps": [
+      {
+        "agent_id": "wedding_photo",
+        "label": "photo",
+        "pass_output": true
+      },
+      {
+        "agent_id": "wedding_devis",
+        "label": "devis",
+        "pass_output": true
+      }
+    ]
+  },
+  {
+    "id": "wedding_ambiance",
+    "name": "Musique et animation",
+    "steps": [
+      {
+        "agent_id": "wedding_ambiance",
+        "label": "ambiance",
+        "pass_output": true
+      },
+      {
+        "agent_id": "wedding_planning",
+        "label": "planning",
+        "pass_output": true
+      }
+    ]
+  },
+  {
+    "id": "wedding_scenographie",
+    "name": "Scénographie",
+    "steps": [
+      {
+        "agent_id": "wedding_scenographie",
+        "label": "scenographie",
+        "pass_output": true
+      },
+      {
+        "agent_id": "wedding_lieu",
+        "label": "lieu",
+        "pass_output": true
+      },
+      {
+        "agent_id": "wedding_budget",
+        "label": "budget",
+        "pass_output": true
+      }
+    ]
+  },
+  {
+    "id": "wedding_invitations",
+    "name": "Invitations",
+    "steps": [
+      {
+        "agent_id": "wedding_invitations",
+        "label": "invitations",
+        "pass_output": true
+      },
+      {
+        "agent_id": "wedding_rsvp",
+        "label": "rsvp",
+        "pass_output": true
+      }
+    ]
+  },
+  {
+    "id": "wedding_rsvp",
+    "name": "Suivi RSVP",
+    "steps": [
+      {
+        "agent_id": "wedding_rsvp",
+        "label": "rsvp",
+        "pass_output": true
+      },
+      {
+        "agent_id": "wedding_tables",
+        "label": "tables",
+        "pass_output": true
+      }
+    ]
+  },
+  {
+    "id": "wedding_tables",
+    "name": "Plan de table",
+    "steps": [
+      {
+        "agent_id": "wedding_rsvp",
+        "label": "rsvp",
+        "pass_output": true
+      },
+      {
+        "agent_id": "wedding_tables",
+        "label": "tables",
+        "pass_output": true
+      },
+      {
+        "agent_id": "wedding_traiteur",
+        "label": "traiteur",
+        "pass_output": true
+      }
+    ]
+  },
+  {
+    "id": "wedding_transport",
+    "name": "Transport et hébergement",
+    "steps": [
+      {
+        "agent_id": "wedding_transport",
+        "label": "transport",
+        "pass_output": true
+      },
+      {
+        "agent_id": "wedding_planning",
+        "label": "planning",
+        "pass_output": true
+      }
+    ]
+  },
+  {
+    "id": "wedding_planning",
+    "name": "Rétroplanning",
+    "steps": [
+      {
+        "agent_id": "wedding_planning",
+        "label": "planning",
+        "pass_output": true
+      },
+      {
+        "agent_id": "wedding_imprevus",
+        "label": "imprevus",
+        "pass_output": true
+      }
+    ]
+  },
+  {
+    "id": "wedding_jourj",
+    "name": "Coordination Jour J",
+    "steps": [
+      {
+        "agent_id": "wedding_planning",
+        "label": "planning",
+        "pass_output": true
+      },
+      {
+        "agent_id": "wedding_jourj",
+        "label": "jourj",
+        "pass_output": true
+      },
+      {
+        "agent_id": "wedding_imprevus",
+        "label": "imprevus",
+        "pass_output": true
+      }
+    ]
+  },
+  {
+    "id": "wedding_imprevus",
+    "name": "Gestion des imprévus",
+    "steps": [
+      {
+        "agent_id": "wedding_imprevus",
+        "label": "imprevus",
+        "pass_output": true
+      },
+      {
+        "agent_id": "wedding_jourj",
+        "label": "jourj",
+        "pass_output": true
+      }
+    ]
+  },
+  {
+    "id": "wedding_cloture",
+    "name": "Clôture financière",
+    "steps": [
+      {
+        "agent_id": "wedding_budget",
+        "label": "budget",
+        "pass_output": true
+      },
+      {
+        "agent_id": "wedding_cloture",
+        "label": "cloture",
+        "pass_output": true
+      }
+    ]
+  },
+  {
+    "id": "wedding_bilan",
+    "name": "Bilan et fidélisation",
+    "steps": [
+      {
+        "agent_id": "wedding_cloture",
+        "label": "cloture",
+        "pass_output": true
+      },
+      {
+        "agent_id": "wedding_bilan",
+        "label": "bilan",
+        "pass_output": true
+      }
+    ]
+  }
+]

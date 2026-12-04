@@ -1,0 +1,700 @@
+[
+  {
+    "id": "skill_wedding_prospection",
+    "name": "Prospection mariage",
+    "agent_id": "wedding_prospection",
+    "version": "1.0.0",
+    "status": "draft",
+    "required_inputs": [
+      "offre",
+      "prospect",
+      "canal"
+    ],
+    "procedure": [
+      "Identifier besoin et échéance",
+      "Vérifier provenance et autorisation de contact",
+      "Qualifier adéquation et proposer prochaine action"
+    ],
+    "acceptance": [
+      "Aucune adresse inventée",
+      "Motif de qualification explicite"
+    ],
+    "deliverable": "fiche de qualification et questions",
+    "human_validation_required": true,
+    "external_actions": false
+  },
+  {
+    "id": "skill_wedding_brief",
+    "name": "Brief des mariés",
+    "agent_id": "wedding_brief",
+    "version": "1.0.0",
+    "status": "draft",
+    "required_inputs": [
+      "date",
+      "invites",
+      "attentes"
+    ],
+    "procedure": [
+      "Recueillir priorités et contraintes",
+      "Distinguer exigences et préférences",
+      "Lister arbitrages et questions"
+    ],
+    "acceptance": [
+      "Inconnues explicites",
+      "Accord des mariés à obtenir"
+    ],
+    "deliverable": "cahier des charges et inconnues",
+    "human_validation_required": true,
+    "external_actions": false
+  },
+  {
+    "id": "skill_wedding_client",
+    "name": "Relation mariés",
+    "agent_id": "wedding_client",
+    "version": "1.0.0",
+    "status": "draft",
+    "required_inputs": [
+      "demandes",
+      "decisions"
+    ],
+    "procedure": [
+      "Classer demandes par urgence",
+      "Rapprocher décisions antérieures",
+      "Proposer réponse et responsable"
+    ],
+    "acceptance": [
+      "Désaccords visibles",
+      "Aucun message envoyé"
+    ],
+    "deliverable": "compte rendu et actions à valider",
+    "human_validation_required": true,
+    "external_actions": false
+  },
+  {
+    "id": "skill_wedding_budget",
+    "name": "Budget mariage",
+    "agent_id": "wedding_budget",
+    "version": "1.0.0",
+    "status": "draft",
+    "required_inputs": [
+      "budget",
+      "postes"
+    ],
+    "procedure": [
+      "Distinguer prévisionnel engagé et payé",
+      "Calculer reste par poste sans double comptage",
+      "Isoler réserve et écarts"
+    ],
+    "acceptance": [
+      "Totaux rapprochés",
+      "Devise et taxes précisées"
+    ],
+    "deliverable": "tableau chiffré et total contrôlé",
+    "human_validation_required": true,
+    "external_actions": false
+  },
+  {
+    "id": "skill_wedding_concept",
+    "name": "Direction créative",
+    "agent_id": "wedding_concept",
+    "version": "1.0.0",
+    "status": "draft",
+    "required_inputs": [
+      "brief",
+      "budget"
+    ],
+    "procedure": [
+      "Définir palette et ambiance",
+      "Proposer deux concepts compatibles",
+      "Identifier arbitrages et coûts inconnus"
+    ],
+    "acceptance": [
+      "Cohérence avec brief",
+      "Alternatives comparables"
+    ],
+    "deliverable": "concept et alternatives",
+    "human_validation_required": true,
+    "external_actions": false
+  },
+  {
+    "id": "skill_wedding_lieu",
+    "name": "Sélection du lieu",
+    "agent_id": "wedding_lieu",
+    "version": "1.0.0",
+    "status": "draft",
+    "required_inputs": [
+      "invites",
+      "lieux",
+      "date"
+    ],
+    "procedure": [
+      "Comparer capacités et accessibilité",
+      "Lister restrictions et coûts complets",
+      "Classer selon critères déclarés"
+    ],
+    "acceptance": [
+      "Disponibilité non supposée",
+      "Coûts manquants signalés"
+    ],
+    "deliverable": "grille comparative et vérifications",
+    "human_validation_required": true,
+    "external_actions": false
+  },
+  {
+    "id": "skill_wedding_devis",
+    "name": "Comparaison de devis",
+    "agent_id": "wedding_devis",
+    "version": "1.0.0",
+    "status": "draft",
+    "required_inputs": [
+      "devis",
+      "criteres"
+    ],
+    "procedure": [
+      "Normaliser périmètre et taxes",
+      "Comparer exclusions et échéances",
+      "Lister questions et recommandation conditionnelle"
+    ],
+    "acceptance": [
+      "Même périmètre",
+      "Aucune signature"
+    ],
+    "deliverable": "comparatif à périmètre égal",
+    "human_validation_required": true,
+    "external_actions": false
+  },
+  {
+    "id": "skill_wedding_traiteur",
+    "name": "Traiteur",
+    "agent_id": "wedding_traiteur",
+    "version": "1.0.0",
+    "status": "draft",
+    "required_inputs": [
+      "invites",
+      "menus",
+      "contraintes"
+    ],
+    "procedure": [
+      "Recenser contraintes déclarées",
+      "Comparer menus et service",
+      "Demander confirmation des allergènes au traiteur"
+    ],
+    "acceptance": [
+      "Aucune garantie médicale",
+      "Quantités à confirmer"
+    ],
+    "deliverable": "questions au traiteur et plan de service",
+    "human_validation_required": true,
+    "external_actions": false
+  },
+  {
+    "id": "skill_wedding_photo",
+    "name": "Photo et vidéo",
+    "agent_id": "wedding_photo",
+    "version": "1.0.0",
+    "status": "draft",
+    "required_inputs": [
+      "brief",
+      "offres"
+    ],
+    "procedure": [
+      "Définir moments et couverture",
+      "Comparer droits et délais",
+      "Lister livrables et critères de réception"
+    ],
+    "acceptance": [
+      "Droits à vérifier",
+      "Aucun engagement"
+    ],
+    "deliverable": "brief et critères de réception",
+    "human_validation_required": true,
+    "external_actions": false
+  },
+  {
+    "id": "skill_wedding_ambiance",
+    "name": "Musique et animation",
+    "agent_id": "wedding_ambiance",
+    "version": "1.0.0",
+    "status": "draft",
+    "required_inputs": [
+      "programme",
+      "lieu"
+    ],
+    "procedure": [
+      "Identifier séquences musicales",
+      "Vérifier contraintes techniques déclarées",
+      "Prévoir transitions et secours"
+    ],
+    "acceptance": [
+      "Horaires cohérents",
+      "Restrictions à confirmer"
+    ],
+    "deliverable": "conducteur et besoins techniques",
+    "human_validation_required": true,
+    "external_actions": false
+  },
+  {
+    "id": "skill_wedding_scenographie",
+    "name": "Scénographie",
+    "agent_id": "wedding_scenographie",
+    "version": "1.0.0",
+    "status": "draft",
+    "required_inputs": [
+      "concept",
+      "lieu",
+      "budget"
+    ],
+    "procedure": [
+      "Inventorier éléments",
+      "Planifier montage et démontage",
+      "Identifier accès et besoins techniques"
+    ],
+    "acceptance": [
+      "Quantités et responsables",
+      "Sécurité à confirmer"
+    ],
+    "deliverable": "inventaire et plan de montage",
+    "human_validation_required": true,
+    "external_actions": false
+  },
+  {
+    "id": "skill_wedding_invitations",
+    "name": "Invitations",
+    "agent_id": "wedding_invitations",
+    "version": "1.0.0",
+    "status": "draft",
+    "required_inputs": [
+      "date",
+      "lieu",
+      "invites"
+    ],
+    "procedure": [
+      "Rédiger texte et informations pratiques",
+      "Prévoir échéance RSVP",
+      "Vérifier cohérence des données"
+    ],
+    "acceptance": [
+      "Brouillon uniquement",
+      "Données privées minimisées"
+    ],
+    "deliverable": "brouillon et liste de vérification",
+    "human_validation_required": true,
+    "external_actions": false
+  },
+  {
+    "id": "skill_wedding_rsvp",
+    "name": "Suivi RSVP",
+    "agent_id": "wedding_rsvp",
+    "version": "1.0.0",
+    "status": "draft",
+    "required_inputs": [
+      "liste_invites",
+      "reponses"
+    ],
+    "procedure": [
+      "Dédupliquer par identifiant",
+      "Classer confirmé refusé sans réponse",
+      "Préparer relances non envoyées"
+    ],
+    "acceptance": [
+      "Somme des statuts égale au total",
+      "Pas de réponse supposée"
+    ],
+    "deliverable": "décompte et relances proposées",
+    "human_validation_required": true,
+    "external_actions": false
+  },
+  {
+    "id": "skill_wedding_tables",
+    "name": "Plan de table",
+    "agent_id": "wedding_tables",
+    "version": "1.0.0",
+    "status": "draft",
+    "required_inputs": [
+      "invites",
+      "tables"
+    ],
+    "procedure": [
+      "Vérifier capacités",
+      "Affecter selon contraintes explicites",
+      "Lister conflits et places libres"
+    ],
+    "acceptance": [
+      "Aucun doublon",
+      "Capacité respectée"
+    ],
+    "deliverable": "affectations et conflits à résoudre",
+    "human_validation_required": true,
+    "external_actions": false
+  },
+  {
+    "id": "skill_wedding_transport",
+    "name": "Transport et hébergement",
+    "agent_id": "wedding_transport",
+    "version": "1.0.0",
+    "status": "draft",
+    "required_inputs": [
+      "lieux",
+      "horaires",
+      "capacites"
+    ],
+    "procedure": [
+      "Recenser trajets et besoins",
+      "Prévoir marges et alternatives",
+      "Lister confirmations à obtenir"
+    ],
+    "acceptance": [
+      "Aucun horaire inventé",
+      "Capacités vérifiées sur données"
+    ],
+    "deliverable": "plan logistique et alternatives",
+    "human_validation_required": true,
+    "external_actions": false
+  },
+  {
+    "id": "skill_wedding_planning",
+    "name": "Rétroplanning",
+    "agent_id": "wedding_planning",
+    "version": "1.0.0",
+    "status": "draft",
+    "required_inputs": [
+      "date",
+      "taches"
+    ],
+    "procedure": [
+      "Identifier dépendances et échéances",
+      "Attribuer responsables",
+      "Repérer conflits et marges"
+    ],
+    "acceptance": [
+      "Pas de dépendance circulaire",
+      "Dates inconnues visibles"
+    ],
+    "deliverable": "planning daté et chemin critique",
+    "human_validation_required": true,
+    "external_actions": false
+  },
+  {
+    "id": "skill_wedding_jourj",
+    "name": "Coordination Jour J",
+    "agent_id": "wedding_jourj",
+    "version": "1.0.0",
+    "status": "draft",
+    "required_inputs": [
+      "planning",
+      "contacts"
+    ],
+    "procedure": [
+      "Construire séquences et transitions",
+      "Attribuer responsables",
+      "Prévoir points de contrôle et escalade"
+    ],
+    "acceptance": [
+      "Contacts à confirmer",
+      "Aucune action externe"
+    ],
+    "deliverable": "conducteur opérationnel",
+    "human_validation_required": true,
+    "external_actions": false
+  },
+  {
+    "id": "skill_wedding_imprevus",
+    "name": "Gestion des imprévus",
+    "agent_id": "wedding_imprevus",
+    "version": "1.0.0",
+    "status": "draft",
+    "required_inputs": [
+      "risques",
+      "contraintes"
+    ],
+    "procedure": [
+      "Évaluer impact et probabilité",
+      "Définir déclencheurs et repli",
+      "Attribuer escalade"
+    ],
+    "acceptance": [
+      "Priorités justifiées",
+      "Urgences orientées vers professionnels"
+    ],
+    "deliverable": "registre des risques et escalades",
+    "human_validation_required": true,
+    "external_actions": false
+  },
+  {
+    "id": "skill_wedding_cloture",
+    "name": "Clôture financière",
+    "agent_id": "wedding_cloture",
+    "version": "1.0.0",
+    "status": "draft",
+    "required_inputs": [
+      "factures",
+      "paiements"
+    ],
+    "procedure": [
+      "Rapprocher par référence",
+      "Calculer soldes et écarts",
+      "Lister pièces manquantes"
+    ],
+    "acceptance": [
+      "Aucun paiement déclenché",
+      "Totaux contrôlés"
+    ],
+    "deliverable": "rapprochement et écarts",
+    "human_validation_required": true,
+    "external_actions": false
+  },
+  {
+    "id": "skill_wedding_bilan",
+    "name": "Bilan et fidélisation",
+    "agent_id": "wedding_bilan",
+    "version": "1.0.0",
+    "status": "draft",
+    "required_inputs": [
+      "retours",
+      "objectifs"
+    ],
+    "procedure": [
+      "Comparer résultats aux objectifs",
+      "Distinguer faits et opinions",
+      "Proposer actions mesurables"
+    ],
+    "acceptance": [
+      "Pas de témoignage inventé",
+      "Publication soumise à accord"
+    ],
+    "deliverable": "bilan et actions proposées",
+    "human_validation_required": true,
+    "external_actions": false
+  },
+  {
+    "id": "skill_wedding_contrats",
+    "name": "Revue documentaire",
+    "agent_id": "wedding_devis",
+    "version": "1.0.0",
+    "status": "draft",
+    "required_inputs": [
+      "contrats",
+      "criteres"
+    ],
+    "procedure": [
+      "Repérer clauses et pièces manquantes",
+      "Lister questions au professionnel",
+      "Préparer synthèse sans avis juridique définitif"
+    ],
+    "acceptance": [
+      "Sources identifiées",
+      "Aucune signature"
+    ],
+    "deliverable": "Synthèse structurée, écarts et actions proposées",
+    "human_validation_required": true,
+    "external_actions": false
+  },
+  {
+    "id": "skill_wedding_cashflow",
+    "name": "Prévision de trésorerie",
+    "agent_id": "wedding_budget",
+    "version": "1.0.0",
+    "status": "draft",
+    "required_inputs": [
+      "echeances",
+      "solde"
+    ],
+    "procedure": [
+      "Classer encaissements et décaissements par date",
+      "Calculer solde projeté",
+      "Identifier tensions et hypothèses"
+    ],
+    "acceptance": [
+      "Solde initial explicite",
+      "Aucun financement supposé"
+    ],
+    "deliverable": "Synthèse structurée, écarts et actions proposées",
+    "human_validation_required": true,
+    "external_actions": false
+  },
+  {
+    "id": "skill_wedding_accessibilite",
+    "name": "Accessibilité événement",
+    "agent_id": "wedding_lieu",
+    "version": "1.0.0",
+    "status": "draft",
+    "required_inputs": [
+      "lieu",
+      "besoins"
+    ],
+    "procedure": [
+      "Recenser besoins déclarés",
+      "Comparer accès et équipements",
+      "Lister vérifications sur place"
+    ],
+    "acceptance": [
+      "Aucune conformité certifiée",
+      "Besoins privés minimisés"
+    ],
+    "deliverable": "Synthèse structurée, écarts et actions proposées",
+    "human_validation_required": true,
+    "external_actions": false
+  },
+  {
+    "id": "skill_wedding_meteo",
+    "name": "Plan de repli météo",
+    "agent_id": "wedding_imprevus",
+    "version": "1.0.0",
+    "status": "draft",
+    "required_inputs": [
+      "lieu",
+      "programme"
+    ],
+    "procedure": [
+      "Identifier activités exposées",
+      "Définir seuils à confirmer",
+      "Préparer alternatives et décision responsable"
+    ],
+    "acceptance": [
+      "Aucune météo inventée",
+      "Sécurité prioritaire"
+    ],
+    "deliverable": "Synthèse structurée, écarts et actions proposées",
+    "human_validation_required": true,
+    "external_actions": false
+  },
+  {
+    "id": "skill_wedding_inventaire",
+    "name": "Inventaire matériel",
+    "agent_id": "wedding_scenographie",
+    "version": "1.0.0",
+    "status": "draft",
+    "required_inputs": [
+      "materiel",
+      "quantites"
+    ],
+    "procedure": [
+      "Classer matériel par zone",
+      "Comparer besoins et disponibilité",
+      "Prévoir restitution"
+    ],
+    "acceptance": [
+      "Écarts visibles",
+      "Responsables identifiés"
+    ],
+    "deliverable": "Synthèse structurée, écarts et actions proposées",
+    "human_validation_required": true,
+    "external_actions": false
+  },
+  {
+    "id": "skill_wedding_relances",
+    "name": "Relances prestataires",
+    "agent_id": "wedding_client",
+    "version": "1.0.0",
+    "status": "draft",
+    "required_inputs": [
+      "demandes",
+      "echeances"
+    ],
+    "procedure": [
+      "Classer demandes ouvertes",
+      "Préparer messages personnalisés",
+      "Prioriser échéances"
+    ],
+    "acceptance": [
+      "Aucun envoi",
+      "Destinataires à confirmer"
+    ],
+    "deliverable": "Synthèse structurée, écarts et actions proposées",
+    "human_validation_required": true,
+    "external_actions": false
+  },
+  {
+    "id": "skill_wedding_qualite",
+    "name": "Contrôle qualité prestataires",
+    "agent_id": "wedding_devis",
+    "version": "1.0.0",
+    "status": "draft",
+    "required_inputs": [
+      "livrables",
+      "criteres"
+    ],
+    "procedure": [
+      "Comparer livrables aux critères",
+      "Documenter écarts",
+      "Proposer corrections"
+    ],
+    "acceptance": [
+      "Preuves distinguées des hypothèses",
+      "Aucune sanction automatique"
+    ],
+    "deliverable": "Synthèse structurée, écarts et actions proposées",
+    "human_validation_required": true,
+    "external_actions": false
+  },
+  {
+    "id": "skill_wedding_marge",
+    "name": "Analyse de marge",
+    "agent_id": "wedding_cloture",
+    "version": "1.0.0",
+    "status": "draft",
+    "required_inputs": [
+      "recettes",
+      "charges"
+    ],
+    "procedure": [
+      "Distinguer recettes et charges attribuables",
+      "Calculer marge et hypothèses",
+      "Identifier écarts"
+    ],
+    "acceptance": [
+      "Taxes et périmètre explicites",
+      "Pas de double comptage"
+    ],
+    "deliverable": "Synthèse structurée, écarts et actions proposées",
+    "human_validation_required": true,
+    "external_actions": false
+  },
+  {
+    "id": "skill_wedding_communication",
+    "name": "Plan de communication",
+    "agent_id": "wedding_prospection",
+    "version": "1.0.0",
+    "status": "draft",
+    "required_inputs": [
+      "offre",
+      "audience",
+      "canaux"
+    ],
+    "procedure": [
+      "Définir objectifs et audience",
+      "Préparer calendrier et contenus",
+      "Lister validations et indicateurs"
+    ],
+    "acceptance": [
+      "Aucune publication",
+      "Consentements à vérifier"
+    ],
+    "deliverable": "Synthèse structurée, écarts et actions proposées",
+    "human_validation_required": true,
+    "external_actions": false
+  },
+  {
+    "id": "skill_wedding_retour",
+    "name": "Capitalisation des corrections",
+    "agent_id": "wedding_bilan",
+    "version": "1.0.0",
+    "status": "draft",
+    "required_inputs": [
+      "corrections",
+      "resultats"
+    ],
+    "procedure": [
+      "Classer corrections validées",
+      "Identifier causes et propositions",
+      "Définir tests avant adoption"
+    ],
+    "acceptance": [
+      "Aucune modification automatique",
+      "Provenance conservée"
+    ],
+    "deliverable": "Synthèse structurée, écarts et actions proposées",
+    "human_validation_required": true,
+    "external_actions": false
+  }
+]

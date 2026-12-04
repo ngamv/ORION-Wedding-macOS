@@ -1,0 +1,2 @@
+# V5.2 — Collaboration consultative
+Transmission des trois derniers brouillons de la même séquence, 2000 caractères chacun, avec provenance et statut non validé. Aucun partage entre séquences. Les résultats complets restent dans le registre existant. Pas de validation factuelle, ni de test Ollama/HTTP réel. Les connaissances restent hors de cette modification. 145 tests hors ligne, comparaison V5.1 réussie.

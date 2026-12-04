@@ -1,0 +1,1502 @@
+[
+  {
+    "id": "STR-001",
+    "domain": "STR",
+    "agent_id": "wedding_prospection",
+    "title": "Positionnement",
+    "content": "Collecter les données du dossier. Vérifier : segments et différenciation. Distinguer faits confirmés, hypothèses et éléments manquants. Produire : proposition de valeur. Soumettre les décisions à validation humaine.",
+    "source": "Brouillon méthodologique ORION V2.3 — sans source externe vérifiée",
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "STR-002",
+    "domain": "STR",
+    "agent_id": "wedding_prospection",
+    "title": "Offre",
+    "content": "Collecter les données du dossier. Vérifier : périmètre et exclusions. Distinguer faits confirmés, hypothèses et éléments manquants. Produire : catalogue. Soumettre les décisions à validation humaine.",
+    "source": "Brouillon méthodologique ORION V2.3 — sans source externe vérifiée",
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "STR-003",
+    "domain": "STR",
+    "agent_id": "wedding_prospection",
+    "title": "Tarification",
+    "content": "Collecter les données du dossier. Vérifier : coûts et marge cible. Distinguer faits confirmés, hypothèses et éléments manquants. Produire : grille tarifaire. Soumettre les décisions à validation humaine.",
+    "source": "Brouillon méthodologique ORION V2.3 — sans source externe vérifiée",
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "STR-004",
+    "domain": "STR",
+    "agent_id": "wedding_prospection",
+    "title": "Capacité",
+    "content": "Collecter les données du dossier. Vérifier : heures disponibles et charge. Distinguer faits confirmés, hypothèses et éléments manquants. Produire : plan de capacité. Soumettre les décisions à validation humaine.",
+    "source": "Brouillon méthodologique ORION V2.3 — sans source externe vérifiée",
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "STR-005",
+    "domain": "STR",
+    "agent_id": "wedding_prospection",
+    "title": "Objectifs",
+    "content": "Collecter les données du dossier. Vérifier : indicateurs et échéances. Distinguer faits confirmés, hypothèses et éléments manquants. Produire : tableau de pilotage. Soumettre les décisions à validation humaine.",
+    "source": "Brouillon méthodologique ORION V2.3 — sans source externe vérifiée",
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "STR-006",
+    "domain": "STR",
+    "agent_id": "wedding_prospection",
+    "title": "Partenariats",
+    "content": "Collecter les données du dossier. Vérifier : complémentarité et conflits. Distinguer faits confirmés, hypothèses et éléments manquants. Produire : matrice partenaires. Soumettre les décisions à validation humaine.",
+    "source": "Brouillon méthodologique ORION V2.3 — sans source externe vérifiée",
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "STR-007",
+    "domain": "STR",
+    "agent_id": "wedding_prospection",
+    "title": "Saisonnalité",
+    "content": "Collecter les données du dossier. Vérifier : historique et hypothèses. Distinguer faits confirmés, hypothèses et éléments manquants. Produire : prévision. Soumettre les décisions à validation humaine.",
+    "source": "Brouillon méthodologique ORION V2.3 — sans source externe vérifiée",
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "STR-008",
+    "domain": "STR",
+    "agent_id": "wedding_prospection",
+    "title": "Qualité",
+    "content": "Collecter les données du dossier. Vérifier : critères de réception. Distinguer faits confirmés, hypothèses et éléments manquants. Produire : référentiel. Soumettre les décisions à validation humaine.",
+    "source": "Brouillon méthodologique ORION V2.3 — sans source externe vérifiée",
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "STR-009",
+    "domain": "STR",
+    "agent_id": "wedding_prospection",
+    "title": "Rentabilité",
+    "content": "Collecter les données du dossier. Vérifier : temps et coûts par mission. Distinguer faits confirmés, hypothèses et éléments manquants. Produire : analyse de marge. Soumettre les décisions à validation humaine.",
+    "source": "Brouillon méthodologique ORION V2.3 — sans source externe vérifiée",
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "STR-010",
+    "domain": "STR",
+    "agent_id": "wedding_prospection",
+    "title": "Risques stratégiques",
+    "content": "Collecter les données du dossier. Vérifier : dépendances et alternatives. Distinguer faits confirmés, hypothèses et éléments manquants. Produire : registre. Soumettre les décisions à validation humaine.",
+    "source": "Brouillon méthodologique ORION V2.3 — sans source externe vérifiée",
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "PRO-001",
+    "domain": "PRO",
+    "agent_id": "wedding_prospection",
+    "title": "Qualification",
+    "content": "Collecter les données du dossier. Vérifier : date budget et lieu. Distinguer faits confirmés, hypothèses et éléments manquants. Produire : fiche prospect. Soumettre les décisions à validation humaine.",
+    "source": "Brouillon méthodologique ORION V2.3 — sans source externe vérifiée",
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "PRO-002",
+    "domain": "PRO",
+    "agent_id": "wedding_prospection",
+    "title": "Canaux",
+    "content": "Collecter les données du dossier. Vérifier : origine et coût. Distinguer faits confirmés, hypothèses et éléments manquants. Produire : comparatif. Soumettre les décisions à validation humaine.",
+    "source": "Brouillon méthodologique ORION V2.3 — sans source externe vérifiée",
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "PRO-003",
+    "domain": "PRO",
+    "agent_id": "wedding_prospection",
+    "title": "Premier contact",
+    "content": "Collecter les données du dossier. Vérifier : besoin et disponibilité. Distinguer faits confirmés, hypothèses et éléments manquants. Produire : brouillon. Soumettre les décisions à validation humaine.",
+    "source": "Brouillon méthodologique ORION V2.3 — sans source externe vérifiée",
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "PRO-004",
+    "domain": "PRO",
+    "agent_id": "wedding_prospection",
+    "title": "Découverte",
+    "content": "Collecter les données du dossier. Vérifier : priorités et contraintes. Distinguer faits confirmés, hypothèses et éléments manquants. Produire : questions. Soumettre les décisions à validation humaine.",
+    "source": "Brouillon méthodologique ORION V2.3 — sans source externe vérifiée",
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "PRO-005",
+    "domain": "PRO",
+    "agent_id": "wedding_prospection",
+    "title": "Relance",
+    "content": "Collecter les données du dossier. Vérifier : accord et historique. Distinguer faits confirmés, hypothèses et éléments manquants. Produire : plan de suivi. Soumettre les décisions à validation humaine.",
+    "source": "Brouillon méthodologique ORION V2.3 — sans source externe vérifiée",
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "PRO-006",
+    "domain": "PRO",
+    "agent_id": "wedding_prospection",
+    "title": "Conversion",
+    "content": "Collecter les données du dossier. Vérifier : étapes et objections. Distinguer faits confirmés, hypothèses et éléments manquants. Produire : entonnoir. Soumettre les décisions à validation humaine.",
+    "source": "Brouillon méthodologique ORION V2.3 — sans source externe vérifiée",
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "PRO-007",
+    "domain": "PRO",
+    "agent_id": "wedding_prospection",
+    "title": "Proposition",
+    "content": "Collecter les données du dossier. Vérifier : périmètre et prix. Distinguer faits confirmés, hypothèses et éléments manquants. Produire : offre. Soumettre les décisions à validation humaine.",
+    "source": "Brouillon méthodologique ORION V2.3 — sans source externe vérifiée",
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "PRO-008",
+    "domain": "PRO",
+    "agent_id": "wedding_prospection",
+    "title": "Refus",
+    "content": "Collecter les données du dossier. Vérifier : motif et préférence de contact. Distinguer faits confirmés, hypothèses et éléments manquants. Produire : compte rendu. Soumettre les décisions à validation humaine.",
+    "source": "Brouillon méthodologique ORION V2.3 — sans source externe vérifiée",
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "PRO-009",
+    "domain": "PRO",
+    "agent_id": "wedding_prospection",
+    "title": "Référencement",
+    "content": "Collecter les données du dossier. Vérifier : source et attribution. Distinguer faits confirmés, hypothèses et éléments manquants. Produire : suivi. Soumettre les décisions à validation humaine.",
+    "source": "Brouillon méthodologique ORION V2.3 — sans source externe vérifiée",
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "PRO-010",
+    "domain": "PRO",
+    "agent_id": "wedding_prospection",
+    "title": "Pipeline",
+    "content": "Collecter les données du dossier. Vérifier : probabilité et prochaine action. Distinguer faits confirmés, hypothèses et éléments manquants. Produire : prévision. Soumettre les décisions à validation humaine.",
+    "source": "Brouillon méthodologique ORION V2.3 — sans source externe vérifiée",
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "CLI-001",
+    "domain": "CLI",
+    "agent_id": "wedding_client",
+    "title": "Accueil",
+    "content": "Collecter les données du dossier. Vérifier : coordonnées et interlocuteurs. Distinguer faits confirmés, hypothèses et éléments manquants. Produire : dossier. Soumettre les décisions à validation humaine.",
+    "source": "Brouillon méthodologique ORION V2.3 — sans source externe vérifiée",
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "CLI-002",
+    "domain": "CLI",
+    "agent_id": "wedding_client",
+    "title": "Brief",
+    "content": "Collecter les données du dossier. Vérifier : attentes et arbitrages. Distinguer faits confirmés, hypothèses et éléments manquants. Produire : cahier des charges. Soumettre les décisions à validation humaine.",
+    "source": "Brouillon méthodologique ORION V2.3 — sans source externe vérifiée",
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "CLI-003",
+    "domain": "CLI",
+    "agent_id": "wedding_client",
+    "title": "Communication",
+    "content": "Collecter les données du dossier. Vérifier : canaux et fréquence. Distinguer faits confirmés, hypothèses et éléments manquants. Produire : charte. Soumettre les décisions à validation humaine.",
+    "source": "Brouillon méthodologique ORION V2.3 — sans source externe vérifiée",
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "CLI-004",
+    "domain": "CLI",
+    "agent_id": "wedding_client",
+    "title": "Réunion",
+    "content": "Collecter les données du dossier. Vérifier : décisions et responsables. Distinguer faits confirmés, hypothèses et éléments manquants. Produire : compte rendu. Soumettre les décisions à validation humaine.",
+    "source": "Brouillon méthodologique ORION V2.3 — sans source externe vérifiée",
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "CLI-005",
+    "domain": "CLI",
+    "agent_id": "wedding_client",
+    "title": "Modification",
+    "content": "Collecter les données du dossier. Vérifier : impact coût délai. Distinguer faits confirmés, hypothèses et éléments manquants. Produire : piste de décision. Soumettre les décisions à validation humaine.",
+    "source": "Brouillon méthodologique ORION V2.3 — sans source externe vérifiée",
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "CLI-006",
+    "domain": "CLI",
+    "agent_id": "wedding_client",
+    "title": "Désaccord",
+    "content": "Collecter les données du dossier. Vérifier : positions et options. Distinguer faits confirmés, hypothèses et éléments manquants. Produire : médiation proposée. Soumettre les décisions à validation humaine.",
+    "source": "Brouillon méthodologique ORION V2.3 — sans source externe vérifiée",
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "CLI-007",
+    "domain": "CLI",
+    "agent_id": "wedding_client",
+    "title": "Validation",
+    "content": "Collecter les données du dossier. Vérifier : version et accord. Distinguer faits confirmés, hypothèses et éléments manquants. Produire : registre. Soumettre les décisions à validation humaine.",
+    "source": "Brouillon méthodologique ORION V2.3 — sans source externe vérifiée",
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "CLI-008",
+    "domain": "CLI",
+    "agent_id": "wedding_client",
+    "title": "Confidentialité",
+    "content": "Collecter les données du dossier. Vérifier : accès et finalité. Distinguer faits confirmés, hypothèses et éléments manquants. Produire : matrice. Soumettre les décisions à validation humaine.",
+    "source": "Brouillon méthodologique ORION V2.3 — sans source externe vérifiée",
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "CLI-009",
+    "domain": "CLI",
+    "agent_id": "wedding_client",
+    "title": "Satisfaction",
+    "content": "Collecter les données du dossier. Vérifier : attentes et écarts. Distinguer faits confirmés, hypothèses et éléments manquants. Produire : questionnaire. Soumettre les décisions à validation humaine.",
+    "source": "Brouillon méthodologique ORION V2.3 — sans source externe vérifiée",
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "CLI-010",
+    "domain": "CLI",
+    "agent_id": "wedding_client",
+    "title": "Transmission",
+    "content": "Collecter les données du dossier. Vérifier : documents et destinataires. Distinguer faits confirmés, hypothèses et éléments manquants. Produire : bordereau. Soumettre les décisions à validation humaine.",
+    "source": "Brouillon méthodologique ORION V2.3 — sans source externe vérifiée",
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FIN-001",
+    "domain": "FIN",
+    "agent_id": "wedding_budget",
+    "title": "Budget initial",
+    "content": "Collecter les données du dossier. Vérifier : enveloppe et postes. Distinguer faits confirmés, hypothèses et éléments manquants. Produire : budget. Soumettre les décisions à validation humaine.",
+    "source": "Brouillon méthodologique ORION V2.3 — sans source externe vérifiée",
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FIN-002",
+    "domain": "FIN",
+    "agent_id": "wedding_budget",
+    "title": "Acomptes",
+    "content": "Collecter les données du dossier. Vérifier : échéances et justificatifs. Distinguer faits confirmés, hypothèses et éléments manquants. Produire : échéancier. Soumettre les décisions à validation humaine.",
+    "source": "Brouillon méthodologique ORION V2.3 — sans source externe vérifiée",
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FIN-003",
+    "domain": "FIN",
+    "agent_id": "wedding_budget",
+    "title": "Engagements",
+    "content": "Collecter les données du dossier. Vérifier : contrats et montants. Distinguer faits confirmés, hypothèses et éléments manquants. Produire : registre. Soumettre les décisions à validation humaine.",
+    "source": "Brouillon méthodologique ORION V2.3 — sans source externe vérifiée",
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FIN-004",
+    "domain": "FIN",
+    "agent_id": "wedding_budget",
+    "title": "Paiements",
+    "content": "Collecter les données du dossier. Vérifier : preuves et rapprochement. Distinguer faits confirmés, hypothèses et éléments manquants. Produire : suivi. Soumettre les décisions à validation humaine.",
+    "source": "Brouillon méthodologique ORION V2.3 — sans source externe vérifiée",
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FIN-005",
+    "domain": "FIN",
+    "agent_id": "wedding_budget",
+    "title": "Réserve",
+    "content": "Collecter les données du dossier. Vérifier : risques et hypothèses. Distinguer faits confirmés, hypothèses et éléments manquants. Produire : scénarios. Soumettre les décisions à validation humaine.",
+    "source": "Brouillon méthodologique ORION V2.3 — sans source externe vérifiée",
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FIN-006",
+    "domain": "FIN",
+    "agent_id": "wedding_budget",
+    "title": "Devis",
+    "content": "Collecter les données du dossier. Vérifier : taxes et exclusions. Distinguer faits confirmés, hypothèses et éléments manquants. Produire : comparatif. Soumettre les décisions à validation humaine.",
+    "source": "Brouillon méthodologique ORION V2.3 — sans source externe vérifiée",
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FIN-007",
+    "domain": "FIN",
+    "agent_id": "wedding_budget",
+    "title": "Dépassement",
+    "content": "Collecter les données du dossier. Vérifier : écart et arbitrage. Distinguer faits confirmés, hypothèses et éléments manquants. Produire : alerte. Soumettre les décisions à validation humaine.",
+    "source": "Brouillon méthodologique ORION V2.3 — sans source externe vérifiée",
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FIN-008",
+    "domain": "FIN",
+    "agent_id": "wedding_budget",
+    "title": "Trésorerie",
+    "content": "Collecter les données du dossier. Vérifier : entrées et sorties datées. Distinguer faits confirmés, hypothèses et éléments manquants. Produire : projection. Soumettre les décisions à validation humaine.",
+    "source": "Brouillon méthodologique ORION V2.3 — sans source externe vérifiée",
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FIN-009",
+    "domain": "FIN",
+    "agent_id": "wedding_budget",
+    "title": "Marge",
+    "content": "Collecter les données du dossier. Vérifier : recettes et coûts. Distinguer faits confirmés, hypothèses et éléments manquants. Produire : calcul. Soumettre les décisions à validation humaine.",
+    "source": "Brouillon méthodologique ORION V2.3 — sans source externe vérifiée",
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "FIN-010",
+    "domain": "FIN",
+    "agent_id": "wedding_budget",
+    "title": "Clôture",
+    "content": "Collecter les données du dossier. Vérifier : factures et soldes. Distinguer faits confirmés, hypothèses et éléments manquants. Produire : rapprochement. Soumettre les décisions à validation humaine.",
+    "source": "Brouillon méthodologique ORION V2.3 — sans source externe vérifiée",
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "JUR-001",
+    "domain": "JUR",
+    "agent_id": "wedding_devis",
+    "title": "Contrat",
+    "content": "Collecter les données du dossier. Vérifier : périmètre et clauses à vérifier. Distinguer faits confirmés, hypothèses et éléments manquants. Produire : questions au juriste. Soumettre les décisions à validation humaine.",
+    "source": "Brouillon méthodologique ORION V2.3 — sans source externe vérifiée",
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "JUR-002",
+    "domain": "JUR",
+    "agent_id": "wedding_devis",
+    "title": "Annulation",
+    "content": "Collecter les données du dossier. Vérifier : conditions écrites et dates. Distinguer faits confirmés, hypothèses et éléments manquants. Produire : analyse à valider. Soumettre les décisions à validation humaine.",
+    "source": "Brouillon méthodologique ORION V2.3 — sans source externe vérifiée",
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "JUR-003",
+    "domain": "JUR",
+    "agent_id": "wedding_devis",
+    "title": "Assurance",
+    "content": "Collecter les données du dossier. Vérifier : attestations et exclusions. Distinguer faits confirmés, hypothèses et éléments manquants. Produire : liste de vérification. Soumettre les décisions à validation humaine.",
+    "source": "Brouillon méthodologique ORION V2.3 — sans source externe vérifiée",
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "JUR-004",
+    "domain": "JUR",
+    "agent_id": "wedding_devis",
+    "title": "Données personnelles",
+    "content": "Collecter les données du dossier. Vérifier : finalité et accès. Distinguer faits confirmés, hypothèses et éléments manquants. Produire : inventaire. Soumettre les décisions à validation humaine.",
+    "source": "Brouillon méthodologique ORION V2.3 — sans source externe vérifiée",
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "JUR-005",
+    "domain": "JUR",
+    "agent_id": "wedding_devis",
+    "title": "Droit image",
+    "content": "Collecter les données du dossier. Vérifier : autorisations et usages. Distinguer faits confirmés, hypothèses et éléments manquants. Produire : questions. Soumettre les décisions à validation humaine.",
+    "source": "Brouillon méthodologique ORION V2.3 — sans source externe vérifiée",
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "JUR-006",
+    "domain": "JUR",
+    "agent_id": "wedding_devis",
+    "title": "Musique",
+    "content": "Collecter les données du dossier. Vérifier : responsabilités et autorisations. Distinguer faits confirmés, hypothèses et éléments manquants. Produire : points à vérifier. Soumettre les décisions à validation humaine.",
+    "source": "Brouillon méthodologique ORION V2.3 — sans source externe vérifiée",
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "JUR-007",
+    "domain": "JUR",
+    "agent_id": "wedding_devis",
+    "title": "Accessibilité",
+    "content": "Collecter les données du dossier. Vérifier : contraintes du lieu. Distinguer faits confirmés, hypothèses et éléments manquants. Produire : questions au responsable. Soumettre les décisions à validation humaine.",
+    "source": "Brouillon méthodologique ORION V2.3 — sans source externe vérifiée",
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "JUR-008",
+    "domain": "JUR",
+    "agent_id": "wedding_devis",
+    "title": "Sous-traitance",
+    "content": "Collecter les données du dossier. Vérifier : responsabilités contractuelles. Distinguer faits confirmés, hypothèses et éléments manquants. Produire : matrice. Soumettre les décisions à validation humaine.",
+    "source": "Brouillon méthodologique ORION V2.3 — sans source externe vérifiée",
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "JUR-009",
+    "domain": "JUR",
+    "agent_id": "wedding_devis",
+    "title": "Litige",
+    "content": "Collecter les données du dossier. Vérifier : preuves et chronologie. Distinguer faits confirmés, hypothèses et éléments manquants. Produire : dossier. Soumettre les décisions à validation humaine.",
+    "source": "Brouillon méthodologique ORION V2.3 — sans source externe vérifiée",
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "JUR-010",
+    "domain": "JUR",
+    "agent_id": "wedding_devis",
+    "title": "Archivage",
+    "content": "Collecter les données du dossier. Vérifier : durées à confirmer. Distinguer faits confirmés, hypothèses et éléments manquants. Produire : plan à valider. Soumettre les décisions à validation humaine.",
+    "source": "Brouillon méthodologique ORION V2.3 — sans source externe vérifiée",
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "LIE-001",
+    "domain": "LIE",
+    "agent_id": "wedding_lieu",
+    "title": "Capacité",
+    "content": "Collecter les données du dossier. Vérifier : configuration et jauge confirmée. Distinguer faits confirmés, hypothèses et éléments manquants. Produire : comparatif. Soumettre les décisions à validation humaine.",
+    "source": "Brouillon méthodologique ORION V2.3 — sans source externe vérifiée",
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "LIE-002",
+    "domain": "LIE",
+    "agent_id": "wedding_lieu",
+    "title": "Visite",
+    "content": "Collecter les données du dossier. Vérifier : mesures et photos autorisées. Distinguer faits confirmés, hypothèses et éléments manquants. Produire : rapport. Soumettre les décisions à validation humaine.",
+    "source": "Brouillon méthodologique ORION V2.3 — sans source externe vérifiée",
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "LIE-003",
+    "domain": "LIE",
+    "agent_id": "wedding_lieu",
+    "title": "Accès",
+    "content": "Collecter les données du dossier. Vérifier : chemins et stationnement. Distinguer faits confirmés, hypothèses et éléments manquants. Produire : plan. Soumettre les décisions à validation humaine.",
+    "source": "Brouillon méthodologique ORION V2.3 — sans source externe vérifiée",
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "LIE-004",
+    "domain": "LIE",
+    "agent_id": "wedding_lieu",
+    "title": "Météo",
+    "content": "Collecter les données du dossier. Vérifier : abri et capacité. Distinguer faits confirmés, hypothèses et éléments manquants. Produire : option de repli. Soumettre les décisions à validation humaine.",
+    "source": "Brouillon méthodologique ORION V2.3 — sans source externe vérifiée",
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "LIE-005",
+    "domain": "LIE",
+    "agent_id": "wedding_lieu",
+    "title": "Horaires",
+    "content": "Collecter les données du dossier. Vérifier : créneaux contractuels. Distinguer faits confirmés, hypothèses et éléments manquants. Produire : planning. Soumettre les décisions à validation humaine.",
+    "source": "Brouillon méthodologique ORION V2.3 — sans source externe vérifiée",
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "LIE-006",
+    "domain": "LIE",
+    "agent_id": "wedding_lieu",
+    "title": "Électricité",
+    "content": "Collecter les données du dossier. Vérifier : besoins et confirmation technique. Distinguer faits confirmés, hypothèses et éléments manquants. Produire : fiche. Soumettre les décisions à validation humaine.",
+    "source": "Brouillon méthodologique ORION V2.3 — sans source externe vérifiée",
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "LIE-007",
+    "domain": "LIE",
+    "agent_id": "wedding_lieu",
+    "title": "Sanitaires",
+    "content": "Collecter les données du dossier. Vérifier : quantité et accessibilité. Distinguer faits confirmés, hypothèses et éléments manquants. Produire : contrôle. Soumettre les décisions à validation humaine.",
+    "source": "Brouillon méthodologique ORION V2.3 — sans source externe vérifiée",
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "LIE-008",
+    "domain": "LIE",
+    "agent_id": "wedding_lieu",
+    "title": "Mobilier",
+    "content": "Collecter les données du dossier. Vérifier : inventaire et dimensions. Distinguer faits confirmés, hypothèses et éléments manquants. Produire : liste. Soumettre les décisions à validation humaine.",
+    "source": "Brouillon méthodologique ORION V2.3 — sans source externe vérifiée",
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "LIE-009",
+    "domain": "LIE",
+    "agent_id": "wedding_lieu",
+    "title": "Bruit",
+    "content": "Collecter les données du dossier. Vérifier : restrictions écrites. Distinguer faits confirmés, hypothèses et éléments manquants. Produire : questions. Soumettre les décisions à validation humaine.",
+    "source": "Brouillon méthodologique ORION V2.3 — sans source externe vérifiée",
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "LIE-010",
+    "domain": "LIE",
+    "agent_id": "wedding_lieu",
+    "title": "Réception",
+    "content": "Collecter les données du dossier. Vérifier : état des lieux et restitution. Distinguer faits confirmés, hypothèses et éléments manquants. Produire : checklist. Soumettre les décisions à validation humaine.",
+    "source": "Brouillon méthodologique ORION V2.3 — sans source externe vérifiée",
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "PRE-001",
+    "domain": "PRE",
+    "agent_id": "wedding_devis",
+    "title": "Sourcing",
+    "content": "Collecter les données du dossier. Vérifier : besoin et critères. Distinguer faits confirmés, hypothèses et éléments manquants. Produire : liste. Soumettre les décisions à validation humaine.",
+    "source": "Brouillon méthodologique ORION V2.3 — sans source externe vérifiée",
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "PRE-002",
+    "domain": "PRE",
+    "agent_id": "wedding_devis",
+    "title": "Disponibilité",
+    "content": "Collecter les données du dossier. Vérifier : date confirmée. Distinguer faits confirmés, hypothèses et éléments manquants. Produire : suivi. Soumettre les décisions à validation humaine.",
+    "source": "Brouillon méthodologique ORION V2.3 — sans source externe vérifiée",
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "PRE-003",
+    "domain": "PRE",
+    "agent_id": "wedding_devis",
+    "title": "Références",
+    "content": "Collecter les données du dossier. Vérifier : preuves et pertinence. Distinguer faits confirmés, hypothèses et éléments manquants. Produire : grille. Soumettre les décisions à validation humaine.",
+    "source": "Brouillon méthodologique ORION V2.3 — sans source externe vérifiée",
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "PRE-004",
+    "domain": "PRE",
+    "agent_id": "wedding_devis",
+    "title": "Comparaison",
+    "content": "Collecter les données du dossier. Vérifier : périmètre identique. Distinguer faits confirmés, hypothèses et éléments manquants. Produire : tableau. Soumettre les décisions à validation humaine.",
+    "source": "Brouillon méthodologique ORION V2.3 — sans source externe vérifiée",
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "PRE-005",
+    "domain": "PRE",
+    "agent_id": "wedding_devis",
+    "title": "Négociation",
+    "content": "Collecter les données du dossier. Vérifier : options et limites. Distinguer faits confirmés, hypothèses et éléments manquants. Produire : proposition. Soumettre les décisions à validation humaine.",
+    "source": "Brouillon méthodologique ORION V2.3 — sans source externe vérifiée",
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "PRE-006",
+    "domain": "PRE",
+    "agent_id": "wedding_devis",
+    "title": "Réservation",
+    "content": "Collecter les données du dossier. Vérifier : accord humain et contrat. Distinguer faits confirmés, hypothèses et éléments manquants. Produire : dossier. Soumettre les décisions à validation humaine.",
+    "source": "Brouillon méthodologique ORION V2.3 — sans source externe vérifiée",
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "PRE-007",
+    "domain": "PRE",
+    "agent_id": "wedding_devis",
+    "title": "Coordination",
+    "content": "Collecter les données du dossier. Vérifier : interfaces et contacts. Distinguer faits confirmés, hypothèses et éléments manquants. Produire : matrice. Soumettre les décisions à validation humaine.",
+    "source": "Brouillon méthodologique ORION V2.3 — sans source externe vérifiée",
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "PRE-008",
+    "domain": "PRE",
+    "agent_id": "wedding_devis",
+    "title": "Livraison",
+    "content": "Collecter les données du dossier. Vérifier : quantités et réception. Distinguer faits confirmés, hypothèses et éléments manquants. Produire : contrôle. Soumettre les décisions à validation humaine.",
+    "source": "Brouillon méthodologique ORION V2.3 — sans source externe vérifiée",
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "PRE-009",
+    "domain": "PRE",
+    "agent_id": "wedding_devis",
+    "title": "Remplacement",
+    "content": "Collecter les données du dossier. Vérifier : alternatives disponibles. Distinguer faits confirmés, hypothèses et éléments manquants. Produire : plan. Soumettre les décisions à validation humaine.",
+    "source": "Brouillon méthodologique ORION V2.3 — sans source externe vérifiée",
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "PRE-010",
+    "domain": "PRE",
+    "agent_id": "wedding_devis",
+    "title": "Évaluation",
+    "content": "Collecter les données du dossier. Vérifier : écarts et preuves. Distinguer faits confirmés, hypothèses et éléments manquants. Produire : bilan. Soumettre les décisions à validation humaine.",
+    "source": "Brouillon méthodologique ORION V2.3 — sans source externe vérifiée",
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "ART-001",
+    "domain": "ART",
+    "agent_id": "wedding_concept",
+    "title": "Palette",
+    "content": "Collecter les données du dossier. Vérifier : préférences et contraintes. Distinguer faits confirmés, hypothèses et éléments manquants. Produire : planche. Soumettre les décisions à validation humaine.",
+    "source": "Brouillon méthodologique ORION V2.3 — sans source externe vérifiée",
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "ART-002",
+    "domain": "ART",
+    "agent_id": "wedding_concept",
+    "title": "Ambiance",
+    "content": "Collecter les données du dossier. Vérifier : thème et cohérence. Distinguer faits confirmés, hypothèses et éléments manquants. Produire : concept. Soumettre les décisions à validation humaine.",
+    "source": "Brouillon méthodologique ORION V2.3 — sans source externe vérifiée",
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "ART-003",
+    "domain": "ART",
+    "agent_id": "wedding_concept",
+    "title": "Fleurs",
+    "content": "Collecter les données du dossier. Vérifier : saison et disponibilité confirmée. Distinguer faits confirmés, hypothèses et éléments manquants. Produire : brief. Soumettre les décisions à validation humaine.",
+    "source": "Brouillon méthodologique ORION V2.3 — sans source externe vérifiée",
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "ART-004",
+    "domain": "ART",
+    "agent_id": "wedding_concept",
+    "title": "Éclairage",
+    "content": "Collecter les données du dossier. Vérifier : zones et besoins. Distinguer faits confirmés, hypothèses et éléments manquants. Produire : plan. Soumettre les décisions à validation humaine.",
+    "source": "Brouillon méthodologique ORION V2.3 — sans source externe vérifiée",
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "ART-005",
+    "domain": "ART",
+    "agent_id": "wedding_concept",
+    "title": "Mobilier",
+    "content": "Collecter les données du dossier. Vérifier : dimensions et circulation. Distinguer faits confirmés, hypothèses et éléments manquants. Produire : implantation. Soumettre les décisions à validation humaine.",
+    "source": "Brouillon méthodologique ORION V2.3 — sans source externe vérifiée",
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "ART-006",
+    "domain": "ART",
+    "agent_id": "wedding_concept",
+    "title": "Signalétique",
+    "content": "Collecter les données du dossier. Vérifier : messages et emplacement. Distinguer faits confirmés, hypothèses et éléments manquants. Produire : inventaire. Soumettre les décisions à validation humaine.",
+    "source": "Brouillon méthodologique ORION V2.3 — sans source externe vérifiée",
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "ART-007",
+    "domain": "ART",
+    "agent_id": "wedding_concept",
+    "title": "Papeterie",
+    "content": "Collecter les données du dossier. Vérifier : formats et cohérence. Distinguer faits confirmés, hypothèses et éléments manquants. Produire : brief. Soumettre les décisions à validation humaine.",
+    "source": "Brouillon méthodologique ORION V2.3 — sans source externe vérifiée",
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "ART-008",
+    "domain": "ART",
+    "agent_id": "wedding_concept",
+    "title": "Montage",
+    "content": "Collecter les données du dossier. Vérifier : ordre et responsables. Distinguer faits confirmés, hypothèses et éléments manquants. Produire : planning. Soumettre les décisions à validation humaine.",
+    "source": "Brouillon méthodologique ORION V2.3 — sans source externe vérifiée",
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "ART-009",
+    "domain": "ART",
+    "agent_id": "wedding_concept",
+    "title": "Démontage",
+    "content": "Collecter les données du dossier. Vérifier : restitution et déchets. Distinguer faits confirmés, hypothèses et éléments manquants. Produire : checklist. Soumettre les décisions à validation humaine.",
+    "source": "Brouillon méthodologique ORION V2.3 — sans source externe vérifiée",
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "ART-010",
+    "domain": "ART",
+    "agent_id": "wedding_concept",
+    "title": "Alternatives",
+    "content": "Collecter les données du dossier. Vérifier : coût et rendu. Distinguer faits confirmés, hypothèses et éléments manquants. Produire : comparatif. Soumettre les décisions à validation humaine.",
+    "source": "Brouillon méthodologique ORION V2.3 — sans source externe vérifiée",
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "RES-001",
+    "domain": "RES",
+    "agent_id": "wedding_traiteur",
+    "title": "Menu",
+    "content": "Collecter les données du dossier. Vérifier : préférences et budget. Distinguer faits confirmés, hypothèses et éléments manquants. Produire : brief. Soumettre les décisions à validation humaine.",
+    "source": "Brouillon méthodologique ORION V2.3 — sans source externe vérifiée",
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "RES-002",
+    "domain": "RES",
+    "agent_id": "wedding_traiteur",
+    "title": "Allergies",
+    "content": "Collecter les données du dossier. Vérifier : déclarations et confirmation traiteur. Distinguer faits confirmés, hypothèses et éléments manquants. Produire : liste restreinte. Soumettre les décisions à validation humaine.",
+    "source": "Brouillon méthodologique ORION V2.3 — sans source externe vérifiée",
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "RES-003",
+    "domain": "RES",
+    "agent_id": "wedding_traiteur",
+    "title": "Quantités",
+    "content": "Collecter les données du dossier. Vérifier : effectif confirmé et portions. Distinguer faits confirmés, hypothèses et éléments manquants. Produire : estimation. Soumettre les décisions à validation humaine.",
+    "source": "Brouillon méthodologique ORION V2.3 — sans source externe vérifiée",
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "RES-004",
+    "domain": "RES",
+    "agent_id": "wedding_traiteur",
+    "title": "Service",
+    "content": "Collecter les données du dossier. Vérifier : horaires et personnel. Distinguer faits confirmés, hypothèses et éléments manquants. Produire : conducteur. Soumettre les décisions à validation humaine.",
+    "source": "Brouillon méthodologique ORION V2.3 — sans source externe vérifiée",
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "RES-005",
+    "domain": "RES",
+    "agent_id": "wedding_traiteur",
+    "title": "Boissons",
+    "content": "Collecter les données du dossier. Vérifier : choix et quantités. Distinguer faits confirmés, hypothèses et éléments manquants. Produire : inventaire. Soumettre les décisions à validation humaine.",
+    "source": "Brouillon méthodologique ORION V2.3 — sans source externe vérifiée",
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "RES-006",
+    "domain": "RES",
+    "agent_id": "wedding_traiteur",
+    "title": "Cuisine",
+    "content": "Collecter les données du dossier. Vérifier : équipements et accès. Distinguer faits confirmés, hypothèses et éléments manquants. Produire : fiche. Soumettre les décisions à validation humaine.",
+    "source": "Brouillon méthodologique ORION V2.3 — sans source externe vérifiée",
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "RES-007",
+    "domain": "RES",
+    "agent_id": "wedding_traiteur",
+    "title": "Dégustation",
+    "content": "Collecter les données du dossier. Vérifier : critères et retours. Distinguer faits confirmés, hypothèses et éléments manquants. Produire : rapport. Soumettre les décisions à validation humaine.",
+    "source": "Brouillon méthodologique ORION V2.3 — sans source externe vérifiée",
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "RES-008",
+    "domain": "RES",
+    "agent_id": "wedding_traiteur",
+    "title": "Enfants",
+    "content": "Collecter les données du dossier. Vérifier : effectif et besoins. Distinguer faits confirmés, hypothèses et éléments manquants. Produire : brief. Soumettre les décisions à validation humaine.",
+    "source": "Brouillon méthodologique ORION V2.3 — sans source externe vérifiée",
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "RES-009",
+    "domain": "RES",
+    "agent_id": "wedding_traiteur",
+    "title": "Repas prestataires",
+    "content": "Collecter les données du dossier. Vérifier : effectif et horaires. Distinguer faits confirmés, hypothèses et éléments manquants. Produire : liste. Soumettre les décisions à validation humaine.",
+    "source": "Brouillon méthodologique ORION V2.3 — sans source externe vérifiée",
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "RES-010",
+    "domain": "RES",
+    "agent_id": "wedding_traiteur",
+    "title": "Restes",
+    "content": "Collecter les données du dossier. Vérifier : consignes du traiteur. Distinguer faits confirmés, hypothèses et éléments manquants. Produire : plan. Soumettre les décisions à validation humaine.",
+    "source": "Brouillon méthodologique ORION V2.3 — sans source externe vérifiée",
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "INV-001",
+    "domain": "INV",
+    "agent_id": "wedding_rsvp",
+    "title": "Liste invités",
+    "content": "Collecter les données du dossier. Vérifier : identifiants et doublons. Distinguer faits confirmés, hypothèses et éléments manquants. Produire : registre. Soumettre les décisions à validation humaine.",
+    "source": "Brouillon méthodologique ORION V2.3 — sans source externe vérifiée",
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "INV-002",
+    "domain": "INV",
+    "agent_id": "wedding_rsvp",
+    "title": "Invitation",
+    "content": "Collecter les données du dossier. Vérifier : date et adresse vérifiées. Distinguer faits confirmés, hypothèses et éléments manquants. Produire : brouillon. Soumettre les décisions à validation humaine.",
+    "source": "Brouillon méthodologique ORION V2.3 — sans source externe vérifiée",
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "INV-003",
+    "domain": "INV",
+    "agent_id": "wedding_rsvp",
+    "title": "RSVP",
+    "content": "Collecter les données du dossier. Vérifier : statuts et échéance. Distinguer faits confirmés, hypothèses et éléments manquants. Produire : tableau. Soumettre les décisions à validation humaine.",
+    "source": "Brouillon méthodologique ORION V2.3 — sans source externe vérifiée",
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "INV-004",
+    "domain": "INV",
+    "agent_id": "wedding_rsvp",
+    "title": "Relances",
+    "content": "Collecter les données du dossier. Vérifier : non-réponses et accord. Distinguer faits confirmés, hypothèses et éléments manquants. Produire : brouillons. Soumettre les décisions à validation humaine.",
+    "source": "Brouillon méthodologique ORION V2.3 — sans source externe vérifiée",
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "INV-005",
+    "domain": "INV",
+    "agent_id": "wedding_rsvp",
+    "title": "Accompagnants",
+    "content": "Collecter les données du dossier. Vérifier : invitations et confirmations. Distinguer faits confirmés, hypothèses et éléments manquants. Produire : effectif. Soumettre les décisions à validation humaine.",
+    "source": "Brouillon méthodologique ORION V2.3 — sans source externe vérifiée",
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "INV-006",
+    "domain": "INV",
+    "agent_id": "wedding_rsvp",
+    "title": "Enfants",
+    "content": "Collecter les données du dossier. Vérifier : besoins déclarés. Distinguer faits confirmés, hypothèses et éléments manquants. Produire : liste. Soumettre les décisions à validation humaine.",
+    "source": "Brouillon méthodologique ORION V2.3 — sans source externe vérifiée",
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "INV-007",
+    "domain": "INV",
+    "agent_id": "wedding_rsvp",
+    "title": "Placement",
+    "content": "Collecter les données du dossier. Vérifier : capacités et préférences. Distinguer faits confirmés, hypothèses et éléments manquants. Produire : plan. Soumettre les décisions à validation humaine.",
+    "source": "Brouillon méthodologique ORION V2.3 — sans source externe vérifiée",
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "INV-008",
+    "domain": "INV",
+    "agent_id": "wedding_rsvp",
+    "title": "Accessibilité",
+    "content": "Collecter les données du dossier. Vérifier : besoins déclarés et accès. Distinguer faits confirmés, hypothèses et éléments manquants. Produire : contrôle. Soumettre les décisions à validation humaine.",
+    "source": "Brouillon méthodologique ORION V2.3 — sans source externe vérifiée",
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "INV-009",
+    "domain": "INV",
+    "agent_id": "wedding_rsvp",
+    "title": "Accueil",
+    "content": "Collecter les données du dossier. Vérifier : horaires et orientation. Distinguer faits confirmés, hypothèses et éléments manquants. Produire : brief. Soumettre les décisions à validation humaine.",
+    "source": "Brouillon méthodologique ORION V2.3 — sans source externe vérifiée",
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "INV-010",
+    "domain": "INV",
+    "agent_id": "wedding_rsvp",
+    "title": "Confidentialité invités",
+    "content": "Collecter les données du dossier. Vérifier : accès limité. Distinguer faits confirmés, hypothèses et éléments manquants. Produire : matrice. Soumettre les décisions à validation humaine.",
+    "source": "Brouillon méthodologique ORION V2.3 — sans source externe vérifiée",
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "LOG-001",
+    "domain": "LOG",
+    "agent_id": "wedding_transport",
+    "title": "Trajets",
+    "content": "Collecter les données du dossier. Vérifier : adresses et temps à vérifier. Distinguer faits confirmés, hypothèses et éléments manquants. Produire : itinéraire. Soumettre les décisions à validation humaine.",
+    "source": "Brouillon méthodologique ORION V2.3 — sans source externe vérifiée",
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "LOG-002",
+    "domain": "LOG",
+    "agent_id": "wedding_transport",
+    "title": "Navettes",
+    "content": "Collecter les données du dossier. Vérifier : capacité et créneaux. Distinguer faits confirmés, hypothèses et éléments manquants. Produire : planning. Soumettre les décisions à validation humaine.",
+    "source": "Brouillon méthodologique ORION V2.3 — sans source externe vérifiée",
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "LOG-003",
+    "domain": "LOG",
+    "agent_id": "wedding_transport",
+    "title": "Hébergement",
+    "content": "Collecter les données du dossier. Vérifier : disponibilité et conditions. Distinguer faits confirmés, hypothèses et éléments manquants. Produire : comparatif. Soumettre les décisions à validation humaine.",
+    "source": "Brouillon méthodologique ORION V2.3 — sans source externe vérifiée",
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "LOG-004",
+    "domain": "LOG",
+    "agent_id": "wedding_transport",
+    "title": "Stationnement",
+    "content": "Collecter les données du dossier. Vérifier : places et accès. Distinguer faits confirmés, hypothèses et éléments manquants. Produire : plan. Soumettre les décisions à validation humaine.",
+    "source": "Brouillon méthodologique ORION V2.3 — sans source externe vérifiée",
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "LOG-005",
+    "domain": "LOG",
+    "agent_id": "wedding_transport",
+    "title": "Livraisons",
+    "content": "Collecter les données du dossier. Vérifier : créneaux et volumes. Distinguer faits confirmés, hypothèses et éléments manquants. Produire : planning. Soumettre les décisions à validation humaine.",
+    "source": "Brouillon méthodologique ORION V2.3 — sans source externe vérifiée",
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "LOG-006",
+    "domain": "LOG",
+    "agent_id": "wedding_transport",
+    "title": "Stockage",
+    "content": "Collecter les données du dossier. Vérifier : zones et responsables. Distinguer faits confirmés, hypothèses et éléments manquants. Produire : inventaire. Soumettre les décisions à validation humaine.",
+    "source": "Brouillon méthodologique ORION V2.3 — sans source externe vérifiée",
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "LOG-007",
+    "domain": "LOG",
+    "agent_id": "wedding_transport",
+    "title": "Matériel",
+    "content": "Collecter les données du dossier. Vérifier : quantités et état. Distinguer faits confirmés, hypothèses et éléments manquants. Produire : registre. Soumettre les décisions à validation humaine.",
+    "source": "Brouillon méthodologique ORION V2.3 — sans source externe vérifiée",
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "LOG-008",
+    "domain": "LOG",
+    "agent_id": "wedding_transport",
+    "title": "Accessibilité transport",
+    "content": "Collecter les données du dossier. Vérifier : besoins et confirmation. Distinguer faits confirmés, hypothèses et éléments manquants. Produire : brief. Soumettre les décisions à validation humaine.",
+    "source": "Brouillon méthodologique ORION V2.3 — sans source externe vérifiée",
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "LOG-009",
+    "domain": "LOG",
+    "agent_id": "wedding_transport",
+    "title": "Retours",
+    "content": "Collecter les données du dossier. Vérifier : horaires et alternatives. Distinguer faits confirmés, hypothèses et éléments manquants. Produire : plan. Soumettre les décisions à validation humaine.",
+    "source": "Brouillon méthodologique ORION V2.3 — sans source externe vérifiée",
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "LOG-010",
+    "domain": "LOG",
+    "agent_id": "wedding_transport",
+    "title": "Repli logistique",
+    "content": "Collecter les données du dossier. Vérifier : risques et contacts. Distinguer faits confirmés, hypothèses et éléments manquants. Produire : scénario. Soumettre les décisions à validation humaine.",
+    "source": "Brouillon méthodologique ORION V2.3 — sans source externe vérifiée",
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "PLA-001",
+    "domain": "PLA",
+    "agent_id": "wedding_planning",
+    "title": "Jalons",
+    "content": "Collecter les données du dossier. Vérifier : dates et responsables. Distinguer faits confirmés, hypothèses et éléments manquants. Produire : calendrier. Soumettre les décisions à validation humaine.",
+    "source": "Brouillon méthodologique ORION V2.3 — sans source externe vérifiée",
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "PLA-002",
+    "domain": "PLA",
+    "agent_id": "wedding_planning",
+    "title": "Dépendances",
+    "content": "Collecter les données du dossier. Vérifier : prérequis et délais. Distinguer faits confirmés, hypothèses et éléments manquants. Produire : graphe. Soumettre les décisions à validation humaine.",
+    "source": "Brouillon méthodologique ORION V2.3 — sans source externe vérifiée",
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "PLA-003",
+    "domain": "PLA",
+    "agent_id": "wedding_planning",
+    "title": "Chemin critique",
+    "content": "Collecter les données du dossier. Vérifier : durées et marges. Distinguer faits confirmés, hypothèses et éléments manquants. Produire : analyse. Soumettre les décisions à validation humaine.",
+    "source": "Brouillon méthodologique ORION V2.3 — sans source externe vérifiée",
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "PLA-004",
+    "domain": "PLA",
+    "agent_id": "wedding_planning",
+    "title": "Charge",
+    "content": "Collecter les données du dossier. Vérifier : disponibilités et tâches. Distinguer faits confirmés, hypothèses et éléments manquants. Produire : plan. Soumettre les décisions à validation humaine.",
+    "source": "Brouillon méthodologique ORION V2.3 — sans source externe vérifiée",
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "PLA-005",
+    "domain": "PLA",
+    "agent_id": "wedding_planning",
+    "title": "Réunions",
+    "content": "Collecter les données du dossier. Vérifier : objectifs et décisions. Distinguer faits confirmés, hypothèses et éléments manquants. Produire : agenda. Soumettre les décisions à validation humaine.",
+    "source": "Brouillon méthodologique ORION V2.3 — sans source externe vérifiée",
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "PLA-006",
+    "domain": "PLA",
+    "agent_id": "wedding_planning",
+    "title": "Alertes",
+    "content": "Collecter les données du dossier. Vérifier : échéances et seuils. Distinguer faits confirmés, hypothèses et éléments manquants. Produire : registre. Soumettre les décisions à validation humaine.",
+    "source": "Brouillon méthodologique ORION V2.3 — sans source externe vérifiée",
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "PLA-007",
+    "domain": "PLA",
+    "agent_id": "wedding_planning",
+    "title": "Versions",
+    "content": "Collecter les données du dossier. Vérifier : changements et approbations. Distinguer faits confirmés, hypothèses et éléments manquants. Produire : historique. Soumettre les décisions à validation humaine.",
+    "source": "Brouillon méthodologique ORION V2.3 — sans source externe vérifiée",
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "PLA-008",
+    "domain": "PLA",
+    "agent_id": "wedding_planning",
+    "title": "Coordination",
+    "content": "Collecter les données du dossier. Vérifier : interfaces prestataires. Distinguer faits confirmés, hypothèses et éléments manquants. Produire : matrice. Soumettre les décisions à validation humaine.",
+    "source": "Brouillon méthodologique ORION V2.3 — sans source externe vérifiée",
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "PLA-009",
+    "domain": "PLA",
+    "agent_id": "wedding_planning",
+    "title": "Contrôle final",
+    "content": "Collecter les données du dossier. Vérifier : preuves et éléments ouverts. Distinguer faits confirmés, hypothèses et éléments manquants. Produire : checklist. Soumettre les décisions à validation humaine.",
+    "source": "Brouillon méthodologique ORION V2.3 — sans source externe vérifiée",
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "PLA-010",
+    "domain": "PLA",
+    "agent_id": "wedding_planning",
+    "title": "Transmission",
+    "content": "Collecter les données du dossier. Vérifier : responsables et documents. Distinguer faits confirmés, hypothèses et éléments manquants. Produire : kit. Soumettre les décisions à validation humaine.",
+    "source": "Brouillon méthodologique ORION V2.3 — sans source externe vérifiée",
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "JOU-001",
+    "domain": "JOU",
+    "agent_id": "wedding_jourj",
+    "title": "Conducteur",
+    "content": "Collecter les données du dossier. Vérifier : heures et responsables. Distinguer faits confirmés, hypothèses et éléments manquants. Produire : planning. Soumettre les décisions à validation humaine.",
+    "source": "Brouillon méthodologique ORION V2.3 — sans source externe vérifiée",
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "JOU-002",
+    "domain": "JOU",
+    "agent_id": "wedding_jourj",
+    "title": "Brief équipe",
+    "content": "Collecter les données du dossier. Vérifier : rôles et contacts. Distinguer faits confirmés, hypothèses et éléments manquants. Produire : fiche. Soumettre les décisions à validation humaine.",
+    "source": "Brouillon méthodologique ORION V2.3 — sans source externe vérifiée",
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "JOU-003",
+    "domain": "JOU",
+    "agent_id": "wedding_jourj",
+    "title": "Accueil",
+    "content": "Collecter les données du dossier. Vérifier : flux et orientation. Distinguer faits confirmés, hypothèses et éléments manquants. Produire : plan. Soumettre les décisions à validation humaine.",
+    "source": "Brouillon méthodologique ORION V2.3 — sans source externe vérifiée",
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "JOU-004",
+    "domain": "JOU",
+    "agent_id": "wedding_jourj",
+    "title": "Cérémonie",
+    "content": "Collecter les données du dossier. Vérifier : séquences et intervenants. Distinguer faits confirmés, hypothèses et éléments manquants. Produire : conducteur. Soumettre les décisions à validation humaine.",
+    "source": "Brouillon méthodologique ORION V2.3 — sans source externe vérifiée",
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "JOU-005",
+    "domain": "JOU",
+    "agent_id": "wedding_jourj",
+    "title": "Transitions",
+    "content": "Collecter les données du dossier. Vérifier : temps et dépendances. Distinguer faits confirmés, hypothèses et éléments manquants. Produire : plan. Soumettre les décisions à validation humaine.",
+    "source": "Brouillon méthodologique ORION V2.3 — sans source externe vérifiée",
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "JOU-006",
+    "domain": "JOU",
+    "agent_id": "wedding_jourj",
+    "title": "Repas",
+    "content": "Collecter les données du dossier. Vérifier : service et annonces. Distinguer faits confirmés, hypothèses et éléments manquants. Produire : coordination. Soumettre les décisions à validation humaine.",
+    "source": "Brouillon méthodologique ORION V2.3 — sans source externe vérifiée",
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "JOU-007",
+    "domain": "JOU",
+    "agent_id": "wedding_jourj",
+    "title": "Animation",
+    "content": "Collecter les données du dossier. Vérifier : créneaux et contraintes. Distinguer faits confirmés, hypothèses et éléments manquants. Produire : brief. Soumettre les décisions à validation humaine.",
+    "source": "Brouillon méthodologique ORION V2.3 — sans source externe vérifiée",
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "JOU-008",
+    "domain": "JOU",
+    "agent_id": "wedding_jourj",
+    "title": "Incident",
+    "content": "Collecter les données du dossier. Vérifier : escalade et responsable. Distinguer faits confirmés, hypothèses et éléments manquants. Produire : registre. Soumettre les décisions à validation humaine.",
+    "source": "Brouillon méthodologique ORION V2.3 — sans source externe vérifiée",
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "JOU-009",
+    "domain": "JOU",
+    "agent_id": "wedding_jourj",
+    "title": "Météo",
+    "content": "Collecter les données du dossier. Vérifier : déclencheurs et repli. Distinguer faits confirmés, hypothèses et éléments manquants. Produire : plan. Soumettre les décisions à validation humaine.",
+    "source": "Brouillon méthodologique ORION V2.3 — sans source externe vérifiée",
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "JOU-010",
+    "domain": "JOU",
+    "agent_id": "wedding_jourj",
+    "title": "Fin de soirée",
+    "content": "Collecter les données du dossier. Vérifier : restitution et transport. Distinguer faits confirmés, hypothèses et éléments manquants. Produire : checklist. Soumettre les décisions à validation humaine.",
+    "source": "Brouillon méthodologique ORION V2.3 — sans source externe vérifiée",
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "MKT-001",
+    "domain": "MKT",
+    "agent_id": "wedding_prospection",
+    "title": "Audience",
+    "content": "Collecter les données du dossier. Vérifier : segments et besoins. Distinguer faits confirmés, hypothèses et éléments manquants. Produire : profil. Soumettre les décisions à validation humaine.",
+    "source": "Brouillon méthodologique ORION V2.3 — sans source externe vérifiée",
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "MKT-002",
+    "domain": "MKT",
+    "agent_id": "wedding_prospection",
+    "title": "Contenu",
+    "content": "Collecter les données du dossier. Vérifier : objectif et canal. Distinguer faits confirmés, hypothèses et éléments manquants. Produire : calendrier. Soumettre les décisions à validation humaine.",
+    "source": "Brouillon méthodologique ORION V2.3 — sans source externe vérifiée",
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "MKT-003",
+    "domain": "MKT",
+    "agent_id": "wedding_prospection",
+    "title": "Portfolio",
+    "content": "Collecter les données du dossier. Vérifier : droits et sélection. Distinguer faits confirmés, hypothèses et éléments manquants. Produire : inventaire. Soumettre les décisions à validation humaine.",
+    "source": "Brouillon méthodologique ORION V2.3 — sans source externe vérifiée",
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "MKT-004",
+    "domain": "MKT",
+    "agent_id": "wedding_prospection",
+    "title": "SEO",
+    "content": "Collecter les données du dossier. Vérifier : intention et pages. Distinguer faits confirmés, hypothèses et éléments manquants. Produire : plan. Soumettre les décisions à validation humaine.",
+    "source": "Brouillon méthodologique ORION V2.3 — sans source externe vérifiée",
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "MKT-005",
+    "domain": "MKT",
+    "agent_id": "wedding_prospection",
+    "title": "Pinterest",
+    "content": "Collecter les données du dossier. Vérifier : thèmes et liens. Distinguer faits confirmés, hypothèses et éléments manquants. Produire : brouillons. Soumettre les décisions à validation humaine.",
+    "source": "Brouillon méthodologique ORION V2.3 — sans source externe vérifiée",
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "MKT-006",
+    "domain": "MKT",
+    "agent_id": "wedding_prospection",
+    "title": "Instagram",
+    "content": "Collecter les données du dossier. Vérifier : formats et autorisations. Distinguer faits confirmés, hypothèses et éléments manquants. Produire : brouillons. Soumettre les décisions à validation humaine.",
+    "source": "Brouillon méthodologique ORION V2.3 — sans source externe vérifiée",
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "MKT-007",
+    "domain": "MKT",
+    "agent_id": "wedding_prospection",
+    "title": "WhatsApp",
+    "content": "Collecter les données du dossier. Vérifier : accord et finalité. Distinguer faits confirmés, hypothèses et éléments manquants. Produire : protocole. Soumettre les décisions à validation humaine.",
+    "source": "Brouillon méthodologique ORION V2.3 — sans source externe vérifiée",
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "MKT-008",
+    "domain": "MKT",
+    "agent_id": "wedding_prospection",
+    "title": "Telegram",
+    "content": "Collecter les données du dossier. Vérifier : destinataires et accès. Distinguer faits confirmés, hypothèses et éléments manquants. Produire : protocole. Soumettre les décisions à validation humaine.",
+    "source": "Brouillon méthodologique ORION V2.3 — sans source externe vérifiée",
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "MKT-009",
+    "domain": "MKT",
+    "agent_id": "wedding_prospection",
+    "title": "Campagne",
+    "content": "Collecter les données du dossier. Vérifier : budget et indicateurs. Distinguer faits confirmés, hypothèses et éléments manquants. Produire : brief. Soumettre les décisions à validation humaine.",
+    "source": "Brouillon méthodologique ORION V2.3 — sans source externe vérifiée",
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "MKT-010",
+    "domain": "MKT",
+    "agent_id": "wedding_prospection",
+    "title": "Mesure",
+    "content": "Collecter les données du dossier. Vérifier : attribution et période. Distinguer faits confirmés, hypothèses et éléments manquants. Produire : rapport. Soumettre les décisions à validation humaine.",
+    "source": "Brouillon méthodologique ORION V2.3 — sans source externe vérifiée",
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "AME-001",
+    "domain": "AME",
+    "agent_id": "wedding_bilan",
+    "title": "Retour clients",
+    "content": "Collecter les données du dossier. Vérifier : questions et réponses. Distinguer faits confirmés, hypothèses et éléments manquants. Produire : bilan. Soumettre les décisions à validation humaine.",
+    "source": "Brouillon méthodologique ORION V2.3 — sans source externe vérifiée",
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "AME-002",
+    "domain": "AME",
+    "agent_id": "wedding_bilan",
+    "title": "Retour équipe",
+    "content": "Collecter les données du dossier. Vérifier : faits et écarts. Distinguer faits confirmés, hypothèses et éléments manquants. Produire : rapport. Soumettre les décisions à validation humaine.",
+    "source": "Brouillon méthodologique ORION V2.3 — sans source externe vérifiée",
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "AME-003",
+    "domain": "AME",
+    "agent_id": "wedding_bilan",
+    "title": "Incidents",
+    "content": "Collecter les données du dossier. Vérifier : causes et preuves. Distinguer faits confirmés, hypothèses et éléments manquants. Produire : analyse. Soumettre les décisions à validation humaine.",
+    "source": "Brouillon méthodologique ORION V2.3 — sans source externe vérifiée",
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "AME-004",
+    "domain": "AME",
+    "agent_id": "wedding_bilan",
+    "title": "Qualité",
+    "content": "Collecter les données du dossier. Vérifier : critères et résultats. Distinguer faits confirmés, hypothèses et éléments manquants. Produire : score. Soumettre les décisions à validation humaine.",
+    "source": "Brouillon méthodologique ORION V2.3 — sans source externe vérifiée",
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "AME-005",
+    "domain": "AME",
+    "agent_id": "wedding_bilan",
+    "title": "Temps",
+    "content": "Collecter les données du dossier. Vérifier : estimé et réel. Distinguer faits confirmés, hypothèses et éléments manquants. Produire : comparatif. Soumettre les décisions à validation humaine.",
+    "source": "Brouillon méthodologique ORION V2.3 — sans source externe vérifiée",
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "AME-006",
+    "domain": "AME",
+    "agent_id": "wedding_bilan",
+    "title": "Budget final",
+    "content": "Collecter les données du dossier. Vérifier : prévu et réel. Distinguer faits confirmés, hypothèses et éléments manquants. Produire : écarts. Soumettre les décisions à validation humaine.",
+    "source": "Brouillon méthodologique ORION V2.3 — sans source externe vérifiée",
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "AME-007",
+    "domain": "AME",
+    "agent_id": "wedding_bilan",
+    "title": "Prestataires",
+    "content": "Collecter les données du dossier. Vérifier : engagements et réception. Distinguer faits confirmés, hypothèses et éléments manquants. Produire : évaluation. Soumettre les décisions à validation humaine.",
+    "source": "Brouillon méthodologique ORION V2.3 — sans source externe vérifiée",
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "AME-008",
+    "domain": "AME",
+    "agent_id": "wedding_bilan",
+    "title": "Connaissances",
+    "content": "Collecter les données du dossier. Vérifier : leçons et sources. Distinguer faits confirmés, hypothèses et éléments manquants. Produire : fiche. Soumettre les décisions à validation humaine.",
+    "source": "Brouillon méthodologique ORION V2.3 — sans source externe vérifiée",
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "AME-009",
+    "domain": "AME",
+    "agent_id": "wedding_bilan",
+    "title": "Optimisation",
+    "content": "Collecter les données du dossier. Vérifier : hypothèse et test. Distinguer faits confirmés, hypothèses et éléments manquants. Produire : proposition. Soumettre les décisions à validation humaine.",
+    "source": "Brouillon méthodologique ORION V2.3 — sans source externe vérifiée",
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "AME-010",
+    "domain": "AME",
+    "agent_id": "wedding_bilan",
+    "title": "Validation",
+    "content": "Collecter les données du dossier. Vérifier : résultats et accord. Distinguer faits confirmés, hypothèses et éléments manquants. Produire : registre. Soumettre les décisions à validation humaine.",
+    "source": "Brouillon méthodologique ORION V2.3 — sans source externe vérifiée",
+    "status": "draft",
+    "version": 1
+  }
+]
